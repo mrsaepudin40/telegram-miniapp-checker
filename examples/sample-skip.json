@@ -1,0 +1,17 @@
+{
+  "app_name": "Example Referral Trap",
+  "daily_earn_usd": 0.05,
+  "minutes_per_day": 30,
+  "withdraw_min_usd": 20,
+  "current_balance_usd": 0,
+  "payout_proof": false,
+  "official_link_verified": false,
+  "requires_deposit": true,
+  "requires_kyc": true,
+  "requires_wallet_connect": true,
+  "referral_required_count": 3,
+  "referrals_have": 0,
+  "withdraw_fee_percent": 20,
+  "ads_required_per_day": 20,
+  "days_until_deadline": 30
+}

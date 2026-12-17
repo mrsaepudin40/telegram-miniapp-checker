@@ -1,0 +1,13 @@
+{
+  "app_name": "Example Tap App",
+  "verdict": "WORK LIGHT",
+  "score": 56,
+  "usd_per_hour": 0.8,
+  "days_to_withdraw": 40,
+  "net_at_withdraw_min_usd": 9.5,
+  "hard_blockers": [],
+  "notes": [
+    "no verified payout proof \u2014 internal balance is not money yet",
+    "wallet connect requested \u2014 use a fresh/burner wallet, never a main wallet"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app_name": "Example Referral Trap",
+  "verdict": "SKIP",
+  "score": 0,
+  "usd_per_hour": 0.1,
+  "days_to_withdraw": 400,
+  "net_at_withdraw_min_usd": 16.0,
+  "hard_blockers": [
+    "requires a deposit / paid upgrade to earn or withdraw",
+    "requires KYC that is not acceptable",
+    "withdraw gated by 3 referrals, only 0 in hand",
+    "cannot reach withdraw minimum before deadline (400d needed, 30d left)"
+  ],
+  "notes": [
+    "no verified payout proof \u2014 internal balance is not money yet",
+    "official link not verified \u2014 impersonator bots are common",
+    "wallet connect requested \u2014 use a fresh/burner wallet, never a main wallet"
+  ]
+}

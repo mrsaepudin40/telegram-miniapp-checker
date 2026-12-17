@@ -1,0 +1,10 @@
+{
+  "app_name": "Example Miner Bot",
+  "verdict": "WORK",
+  "score": 98,
+  "usd_per_hour": 3.0,
+  "days_to_withdraw": 8,
+  "net_at_withdraw_min_usd": 5.0,
+  "hard_blockers": [],
+  "notes": []
+}

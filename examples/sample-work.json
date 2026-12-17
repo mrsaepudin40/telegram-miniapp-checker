@@ -1,0 +1,16 @@
+{
+  "app_name": "Example Miner Bot",
+  "daily_earn_usd": 0.5,
+  "minutes_per_day": 10,
+  "withdraw_min_usd": 5,
+  "current_balance_usd": 1,
+  "payout_proof": true,
+  "official_link_verified": true,
+  "requires_deposit": false,
+  "requires_kyc": false,
+  "requires_wallet_connect": false,
+  "referral_required_count": 0,
+  "referrals_have": 0,
+  "withdraw_fee_percent": 0,
+  "ads_required_per_day": 0
+}
